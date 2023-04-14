@@ -3,7 +3,7 @@ Welcome to "Catalog Crusader" - the ultimate sniping tool for limited items! If 
 ****[Download](https://github.com/SNOWBURNTSNIPER/Limited-UGC-Sniper/archive/refs/heads/main.zip)****
 
 
-
+.
 ****![The Sniper in use](https://i.imgur.com/Ldyy68E.png)****
 
 
